@@ -30,6 +30,7 @@
 - [Sprout Social](https://sproutsocial.com) - Social media management and analytics platform.
 - [Later](https://later.com) - Visual social media planner and scheduler.
 - [TweetDeck](https://tweetdeck.twitter.com) - Monitor and manage Twitter activity with customizable columns.
+- [SocialQ](https://socialq.richexplorer.com) - Desktop app that auto-posts Reels from Google Drive folders to multiple Instagram accounts on a schedule.
 
 ## Content Creation
 - [Canva](https://canva.com) - Create stunning visuals and graphics for social media.
