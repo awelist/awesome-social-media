@@ -29,6 +29,7 @@
 - [Buffer](https://buffer.com) - Plan, create, and schedule content for social media.
 - [Sprout Social](https://sproutsocial.com) - Social media management and analytics platform.
 - [Later](https://later.com) - Visual social media planner and scheduler.
+- [Lead Scorer MCP](https://lead-scorer.com/mcp-server) - Review posts and comments across LinkedIn, X, and Reddit and schedule approved LinkedIn posts from an AI assistant.
 - [TweetDeck](https://tweetdeck.twitter.com) - Monitor and manage Twitter activity with customizable columns.
 
 ## Content Creation
