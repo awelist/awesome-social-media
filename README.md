@@ -29,6 +29,7 @@
 - [Buffer](https://buffer.com) - Plan, create, and schedule content for social media.
 - [Sprout Social](https://sproutsocial.com) - Social media management and analytics platform.
 - [Later](https://later.com) - Visual social media planner and scheduler.
+- [Repping.AI](https://www.repping.ai) - Schedule posts to 20+ platforms, with a link-in-bio page, Instagram auto DMs, post analytics and a remote MCP server.
 - [TweetDeck](https://tweetdeck.twitter.com) - Monitor and manage Twitter activity with customizable columns.
 
 ## Content Creation
