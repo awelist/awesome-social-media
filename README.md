@@ -36,6 +36,7 @@
 - [Adobe Spark](https://spark.adobe.com) - Easily create videos, graphics, and web pages for social media.
 - [Unsplash](https://unsplash.com) - A collection of high-quality, royalty-free images for your social media posts.
 - [Pexels](https://pexels.com) - Another great source for free stock photos and videos.
+- [Vidmoat](https://www.vidmoat.com/) - A hosted AI video editor for short-form social video: describe edits in chat, review them on a timeline, render MP4 for TikTok, Reels and Shorts.
 
 ## Community Management
 - [Sprinklr](https://www.sprinklr.com) - End-to-end social media management and customer experience platform.
