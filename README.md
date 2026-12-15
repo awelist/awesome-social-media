@@ -62,6 +62,7 @@
 - [Hashtagify](https://hashtagify.me) - Discover popular and trending hashtags related to your content.
 - [RiteTag](https://ritetag.com) - Get hashtag suggestions based on real-time engagement data.
 - [Display Purposes](https://displaypurposes.com) - Find relevant and popular hashtags for your posts.
+- [igtrackr Hashtag Analyzer](https://igtrackr.com/tools/hashtag-analyzer) - Look up volume, reach, top posts and related tags for any Instagram hashtag.
 
 ## Engagement and Interaction
 - [Agorapulse](https://www.agorapulse.com) - Manage social media interactions, messages, and comments.
