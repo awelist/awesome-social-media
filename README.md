@@ -59,6 +59,7 @@
 - [Upfluence](https://upfluence.com) - Find influencers, manage campaigns, and measure results.
 
 ## Hashtag Research
+- [Best IG Captions Instagram Hashtag Generator](https://bestigcaptions.com/instagram-hashtag-generator/) - Generates copy-and-paste Instagram hashtag sets by category, keyword, and set size.
 - [Hashtagify](https://hashtagify.me) - Discover popular and trending hashtags related to your content.
 - [RiteTag](https://ritetag.com) - Get hashtag suggestions based on real-time engagement data.
 - [Display Purposes](https://displaypurposes.com) - Find relevant and popular hashtags for your posts.
