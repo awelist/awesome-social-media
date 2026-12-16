@@ -34,6 +34,7 @@
 ## Content Creation
 - [Canva](https://canva.com) - Create stunning visuals and graphics for social media.
 - [Adobe Spark](https://spark.adobe.com) - Easily create videos, graphics, and web pages for social media.
+- [Kling AI](https://kling.ai) - Generate social media videos, product visuals, and motion clips from text or reference images.
 - [Unsplash](https://unsplash.com) - A collection of high-quality, royalty-free images for your social media posts.
 - [Pexels](https://pexels.com) - Another great source for free stock photos and videos.
 
