@@ -34,6 +34,7 @@
 ## Content Creation
 - [Canva](https://canva.com) - Create stunning visuals and graphics for social media.
 - [Adobe Spark](https://spark.adobe.com) - Easily create videos, graphics, and web pages for social media.
+- [SpokesX](https://www.spokesx.com/) - AI spokesperson and short-form social video workspace combining per-brand spaces, reusable virtual actors, 9:16 safe-zone review, and clean MP4 exports.
 - [Unsplash](https://unsplash.com) - A collection of high-quality, royalty-free images for your social media posts.
 - [Pexels](https://pexels.com) - Another great source for free stock photos and videos.
 
