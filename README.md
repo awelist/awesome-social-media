@@ -55,6 +55,7 @@
 - [Twitter Ads](https://ads.twitter.com) - Promote your content and reach your audience on Twitter.
 
 ## Influencer Marketing
+- [B2B Influencers](https://b2binfluencer.marketing/) - Find LinkedIn, YouTube and X creators by topic and review their recent posts.
 - [BuzzStream](https://www.buzzstream.com) - Manage and track influencer outreach campaigns.
 - [Upfluence](https://upfluence.com) - Find influencers, manage campaigns, and measure results.
 
