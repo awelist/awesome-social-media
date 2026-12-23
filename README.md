@@ -30,6 +30,7 @@
 - [Sprout Social](https://sproutsocial.com) - Social media management and analytics platform.
 - [Later](https://later.com) - Visual social media planner and scheduler.
 - [TweetDeck](https://tweetdeck.twitter.com) - Monitor and manage Twitter activity with customizable columns.
+- [Overdrive Lab Agent](https://overdrivelab.com/agents) - Draft, review, and schedule approved social posts from a compatible AI app.
 
 ## Content Creation
 - [Canva](https://canva.com) - Create stunning visuals and graphics for social media.
@@ -44,7 +45,7 @@
 
 ## Analytics and Tracking
 - [Google Analytics](https://analytics.google.com) - Measure and analyze website traffic from social media.
-- [Sprout Social](https://sproutsocial.com) - Provides in-depth social media analytics and reporting.
+- [Sprout Social](https://sproutsocial.com/features/social-media-analytics/) - Provides in-depth social media analytics and reporting.
 - [Buzzsumo](https://buzzsumo.com) - Discover the most shared content and influencers for any topic.
 - [Brand24](https://brand24.com) - Monitor and track social media mentions of your brand.
 
@@ -85,9 +86,9 @@
 - [Social Media Examiner](https://www.socialmediaexaminer.com) - Comprehensive guides and industry reports on social media marketing.
 
 ## Books
-- [Jab, Jab, Jab, Right Hook](https://www.amazon.com/Jab-Right-Hook-Story-Social/dp/006227306X) by Gary Vaynerchuk
-- [Contagious: How to Build Word of Mouth in the Digital Age](https://www.amazon.com/Contagious-Build-Word-Mouth-Digital/dp/1451686579) by Jonah Berger
-- [The Art of Social Media: Power Tips for Power Users](https://www.amazon.com/Art-Social-Media-Power-Users/dp/1591848075) by Guy Kawasaki and Peg Fitzpatrick
+- [Jab, Jab, Jab, Right Hook](https://www.amazon.com/Jab-Right-Hook-Story-Social/dp/006227306X) - By Gary Vaynerchuk
+- [Contagious: How to Build Word of Mouth in the Digital Age](https://www.amazon.com/Contagious-Build-Word-Mouth-Digital/dp/1451686579) - By Jonah Berger
+- [The Art of Social Media: Power Tips for Power Users](https://www.amazon.com/Art-Social-Media-Power-Users/dp/1591848075) - By Guy Kawasaki and Peg Fitzpatrick
 
 ## Contribute
 
