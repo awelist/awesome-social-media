@@ -27,6 +27,7 @@
 ## Social Media Management Tools
 - [Hootsuite](https://hootsuite.com) - Manage and schedule posts across multiple social media platforms.
 - [Buffer](https://buffer.com) - Plan, create, and schedule content for social media.
+- [Sofia](https://www.sofia-post.com/en/ai-agents) - Schedule social posts and compare engagement across connected accounts from an MCP client.
 - [Sprout Social](https://sproutsocial.com) - Social media management and analytics platform.
 - [Later](https://later.com) - Visual social media planner and scheduler.
 - [TweetDeck](https://tweetdeck.twitter.com) - Monitor and manage Twitter activity with customizable columns.
