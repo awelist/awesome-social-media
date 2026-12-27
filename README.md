@@ -12,6 +12,7 @@
 
 ## Table of Contents
 - [Social Media Management Tools](#social-media-management-tools)
+- [A1 Lane](https://a1lane.ai/channels) - Schedule, publish, and verify posts and video across 12 platforms plus 5 community connectors with read-back delivery receipts, REST API, CLI, and remote MCP server ([Docs](https://docs.a1lane.ai/)).
 - [Content Creation](#content-creation)
 - [Community Management](#community-management)
 - [Analytics and Tracking](#analytics-and-tracking)
