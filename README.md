@@ -47,6 +47,7 @@
 - [Sprout Social](https://sproutsocial.com) - Provides in-depth social media analytics and reporting.
 - [Buzzsumo](https://buzzsumo.com) - Discover the most shared content and influencers for any topic.
 - [Brand24](https://brand24.com) - Monitor and track social media mentions of your brand.
+- [XPilot](https://xpilot.one/en/) - Track fast-moving X (Twitter) posts, small-account breakouts, bookmark-rate articles, and growing creators across seven live boards with browser-based search and character tools.
 
 ## Social Media Advertising
 - [Facebook Ads Manager](https://www.facebook.com/business/ads) - Create and manage Facebook and Instagram ad campaigns.
